@@ -1,0 +1,41 @@
+{
+  "feature_names": [
+    "heart_rate",
+    "spo2",
+    "temperature",
+    "blood_pressure"
+  ],
+  "model_type": "IsolationForest",
+  "contamination": 0.06,
+  "training_rows": 3000,
+  "holdout_rows": 1000,
+  "synthetic_training_data": true,
+  "clinical_status": "educational-screening-only",
+  "metrics": {
+    "normal": {
+      "precision": 0.9989361702127659,
+      "recall": 0.9989361702127659,
+      "f1-score": 0.9989361702127659,
+      "support": 940.0
+    },
+    "anomaly": {
+      "precision": 0.9833333333333333,
+      "recall": 0.9833333333333333,
+      "f1-score": 0.9833333333333333,
+      "support": 60.0
+    },
+    "accuracy": 0.998,
+    "macro avg": {
+      "precision": 0.9911347517730495,
+      "recall": 0.9911347517730495,
+      "f1-score": 0.9911347517730495,
+      "support": 1000.0
+    },
+    "weighted avg": {
+      "precision": 0.998,
+      "recall": 0.998,
+      "f1-score": 0.998,
+      "support": 1000.0
+    }
+  }
+}

@@ -1,0 +1,5 @@
+[
+  {"patient_id": 1, "heart_rate": 79, "spo2": 98, "temperature": 36.89, "blood_pressure": 117},
+  {"patient_id": 2, "heart_rate": 158, "spo2": 83, "temperature": 36.28, "blood_pressure": 112},
+  {"patient_id": 3, "heart_rate": "invalid", "spo2": 97, "temperature": 36.83, "blood_pressure": 105}
+]
